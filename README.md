@@ -164,7 +164,7 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.Extensions.Tasks/"><b>NetEvolve.Extensions.Tasks</b></a><br/>
         <sup><a href="https://github.com/dailydevops/extensions.tasks">https://github.com/dailydevops/extensions.tasks</a></sup><br/>
-        <p>This library provides simple extension methods for `Task`, `Task<T>`, `ValueTask` and `ValueTask<T>`.</p>
+        <p>This library provides simple extension methods for `Task`, `Task<T>`, `ValueTask` and `ValueTask<T>`, including `WhenAll` for `ValueTask` and waiting with timeouts.</p>
       </td>
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.Extensions.Tasks/">
