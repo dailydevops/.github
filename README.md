@@ -1566,6 +1566,18 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
     </tr>
     <tr>
       <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Ids/"><b>NetEvolve.Ids</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/ids">https://github.com/dailydevops/ids</a></sup><br/>
+        <p>Source generator for strongly typed IDs with zero overhead compared to the raw value.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Ids/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.Ids?logo=nuget&style=for-the-badge" alt="NetEvolve.Ids Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://www.nuget.org/packages/NetEvolve.Logging.Abstractions/"><b>NetEvolve.Logging.Abstractions</b></a><br/>
         <sup><a href="https://github.com/dailydevops/logging.abstractions.git">https://github.com/dailydevops/logging.abstractions.git</a></sup><br/>
         <p>Contains several abstractions for logging, based on the nuget package `Microsoft.Extensions.Logging.Abstractions`.</p>
