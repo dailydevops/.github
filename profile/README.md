@@ -1590,7 +1590,7 @@ We try to keep our packages as simple as possible, focusing on a single task or 
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.Ids/"><b>NetEvolve.Ids</b></a><br/>
         <sup><a href="https://github.com/dailydevops/ids">https://github.com/dailydevops/ids</a></sup><br/>
-        <p>Source generator for strongly typed IDs with zero overhead compared to the raw value.</p>
+        <p>Roslyn source generator for strongly typed IDs in C#, backed by integers, Guid, Ulid or string, with integrations for EF Core, System.Text.Json, OpenAPI, Dapper, MessagePack, Orleans and more.</p>
       </td>
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.Ids/">
@@ -1919,6 +1919,18 @@ We try to keep our packages as simple as possible, focusing on a single task or 
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.Pulse.SqlServer/">
           <img src="https://img.shields.io/nuget/v/NetEvolve.Pulse.SqlServer?logo=nuget&style=for-the-badge" alt="NetEvolve.Pulse.SqlServer Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Schemas/"><b>NetEvolve.Schemas</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/schemas">https://github.com/dailydevops/schemas</a></sup><br/>
+        <p>Format-agnostic, span-based .NET libraries for reading, validating, and querying XML-based schema formats such as XSD and Schematron.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Schemas/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.Schemas?logo=nuget&style=for-the-badge" alt="NetEvolve.Schemas Version" />
         </a>
       </td>
     </tr>
