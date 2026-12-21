@@ -1936,6 +1936,66 @@ We try to keep our packages as simple as possible, focusing on a single task or 
     </tr>
     <tr>
       <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Schemas.DependencyInjection/"><b>NetEvolve.Schemas.DependencyInjection</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/schemas">https://github.com/dailydevops/schemas</a></sup><br/>
+        <p>Format-agnostic, span-based .NET libraries for reading, validating, and querying XML-based schema formats such as XSD and Schematron.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Schemas.DependencyInjection/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.Schemas.DependencyInjection?logo=nuget&style=for-the-badge" alt="NetEvolve.Schemas.DependencyInjection Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Schemas.Schematron/"><b>NetEvolve.Schemas.Schematron</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/schemas">https://github.com/dailydevops/schemas</a></sup><br/>
+        <p>Format-agnostic, span-based .NET libraries for reading, validating, and querying XML-based schema formats such as XSD and Schematron.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Schemas.Schematron/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.Schemas.Schematron?logo=nuget&style=for-the-badge" alt="NetEvolve.Schemas.Schematron Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Schemas.Xml/"><b>NetEvolve.Schemas.Xml</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/schemas">https://github.com/dailydevops/schemas</a></sup><br/>
+        <p>Format-agnostic, span-based .NET libraries for reading, validating, and querying XML-based schema formats such as XSD and Schematron.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Schemas.Xml/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.Schemas.Xml?logo=nuget&style=for-the-badge" alt="NetEvolve.Schemas.Xml Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Schemas.XPath/"><b>NetEvolve.Schemas.XPath</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/schemas">https://github.com/dailydevops/schemas</a></sup><br/>
+        <p>Format-agnostic, span-based .NET libraries for reading, validating, and querying XML-based schema formats such as XSD and Schematron.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Schemas.XPath/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.Schemas.XPath?logo=nuget&style=for-the-badge" alt="NetEvolve.Schemas.XPath Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Schemas.Xsd/"><b>NetEvolve.Schemas.Xsd</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/schemas">https://github.com/dailydevops/schemas</a></sup><br/>
+        <p>Format-agnostic, span-based .NET libraries for reading, validating, and querying XML-based schema formats such as XSD and Schematron.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.Schemas.Xsd/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.Schemas.Xsd?logo=nuget&style=for-the-badge" alt="NetEvolve.Schemas.Xsd Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://www.nuget.org/packages/NetEvolve.SequentialGuid/"><b>NetEvolve.SequentialGuid</b></a><br/>
         <sup><a href="https://github.com/dailydevops/sequentialguid">https://github.com/dailydevops/sequentialguid</a></sup><br/>
         <p>Small project for the generation of sequential Guids.</p>
