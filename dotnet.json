@@ -141,6 +141,16 @@
       ]
     },
     {
+      "groupName": "GCP packages",
+      "groupSlug": "gcp-packages",
+      "matchManagers": [
+        "nuget"
+      ],
+      "matchPackageNames": [
+        "Google.Cloud.*"
+      ]
+    },
+    {
       "groupName": "NetEvolve HttpCorrelation packages",
       "groupSlug": "netevolve-httpcorrelation-packages",
       "matchManagers": [
