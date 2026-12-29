@@ -2,6 +2,8 @@
 
 Welcome to our GitHub profile! We are a bunch of developers who love to share our knowledge and experience with the community. As part of our daily requirements, we create and maintain NuGet packages, mostly building blocks for .NET applications.
 
+We also write about .NET, Azure and DevOps on our blog: [https://daily-devops.net](https://daily-devops.net).
+
 ## Table of contents
 
 [**Overview - GitHub Actions**](#overview---github-actions)
