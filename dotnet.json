@@ -151,6 +151,16 @@
       ]
     },
     {
+      "groupName": "OCI packages",
+      "groupSlug": "oci-packages",
+      "matchManagers": [
+        "nuget"
+      ],
+      "matchPackageNames": [
+        "OCI.DotNetSDK.*"
+      ]
+    },
+    {
       "groupName": "NetEvolve HttpCorrelation packages",
       "groupSlug": "netevolve-httpcorrelation-packages",
       "matchManagers": [
