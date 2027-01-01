@@ -438,6 +438,30 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
     </tr>
     <tr>
       <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.AWS.Kinesis/"><b>NetEvolve.HealthChecks.AWS.Kinesis</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Amazon Kinesis Data Streams.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.AWS.Kinesis/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.AWS.Kinesis?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.AWS.Kinesis Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.AWS.KMS/"><b>NetEvolve.HealthChecks.AWS.KMS</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for AWS Key Management Service (KMS).</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.AWS.KMS/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.AWS.KMS?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.AWS.KMS Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.AWS.S3/"><b>NetEvolve.HealthChecks.AWS.S3</b></a><br/>
         <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
         <p>Contains HealthChecks for AWS Simple Storage Service (S3).</p>
@@ -445,6 +469,18 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.AWS.S3/">
           <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.AWS.S3?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.AWS.S3 Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.AWS.SecretsManager/"><b>NetEvolve.HealthChecks.AWS.SecretsManager</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for AWS Secrets Manager.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.AWS.SecretsManager/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.AWS.SecretsManager?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.AWS.SecretsManager Version" />
         </a>
       </td>
     </tr>
@@ -474,6 +510,18 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
     </tr>
     <tr>
       <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.AWS.SystemsManager/"><b>NetEvolve.HealthChecks.AWS.SystemsManager</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for AWS Systems Manager Parameter Store.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.AWS.SystemsManager/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.AWS.SystemsManager?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.AWS.SystemsManager Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Azure/"><b>NetEvolve.HealthChecks.Azure</b></a><br/>
         <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
         <p>Contains HealthChecks for various Azure services.</p>
@@ -481,6 +529,18 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Azure/">
           <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Azure?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Azure Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Azure.AppConfiguration/"><b>NetEvolve.HealthChecks.Azure.AppConfiguration</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Azure App Configuration, based on the nuget package `Azure.Data.AppConfiguration`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Azure.AppConfiguration/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Azure.AppConfiguration?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Azure.AppConfiguration Version" />
         </a>
       </td>
     </tr>
@@ -522,6 +582,18 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
     </tr>
     <tr>
       <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Azure.DigitalTwin/"><b>NetEvolve.HealthChecks.Azure.DigitalTwin</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Azure Digital Twins.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Azure.DigitalTwin/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Azure.DigitalTwin?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Azure.DigitalTwin Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Azure.EventHubs/"><b>NetEvolve.HealthChecks.Azure.EventHubs</b></a><br/>
         <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
         <p>Contains HealthChecks for Azure Event Hubs.</p>
@@ -529,6 +601,30 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Azure.EventHubs/">
           <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Azure.EventHubs?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Azure.EventHubs Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Azure.Files/"><b>NetEvolve.HealthChecks.Azure.Files</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Azure Files.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Azure.Files/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Azure.Files?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Azure.Files Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Azure.IotHub/"><b>NetEvolve.HealthChecks.Azure.IotHub</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Azure IoT Hub.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Azure.IotHub/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Azure.IotHub?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Azure.IotHub Version" />
         </a>
       </td>
     </tr>
@@ -668,7 +764,7 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.CouchDb/"><b>NetEvolve.HealthChecks.CouchDb</b></a><br/>
         <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
-        <p>Contains HealthChecks for CouchDb, based on the nuget package `MyCouch`.</p>
+        <p>Contains HealthChecks for CouchDb, based on the nuget package `CouchDB.NET`.</p>
       </td>
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.CouchDb/">
@@ -817,6 +913,42 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.GCP.PubSub/">
           <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.GCP.PubSub?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.GCP.PubSub Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.GCP.SecretManager/"><b>NetEvolve.HealthChecks.GCP.SecretManager</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Google Cloud Secret Manager, based on the nuget package `Google.Cloud.SecretManager.V1`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.GCP.SecretManager/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.GCP.SecretManager?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.GCP.SecretManager Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.GCP.Spanner/"><b>NetEvolve.HealthChecks.GCP.Spanner</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Google Cloud Spanner, based on the nuget package `Google.Cloud.Spanner.Data`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.GCP.Spanner/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.GCP.Spanner?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.GCP.Spanner Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.GCP.Storage/"><b>NetEvolve.HealthChecks.GCP.Storage</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Google Cloud Storage, based on the nuget package `Google.Cloud.Storage.V1`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.GCP.Storage/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.GCP.Storage?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.GCP.Storage Version" />
         </a>
       </td>
     </tr>
@@ -1028,7 +1160,7 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.NATS/"><b>NetEvolve.HealthChecks.NATS</b></a><br/>
         <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
-        <p>Contains HealthChecks for NATS, based on the nuget package `NATS.Client`.</p>
+        <p>Contains HealthChecks for NATS, based on the nuget package `NATS.Net`.</p>
       </td>
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.NATS/">
@@ -1069,6 +1201,114 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Npgsql.Devart/">
           <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Npgsql.Devart?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Npgsql.Devart Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI/"><b>NetEvolve.HealthChecks.OCI</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for various Oracle Cloud Infrastructure (OCI) services.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.OCI?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.OCI Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.Functions/"><b>NetEvolve.HealthChecks.OCI.Functions</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Oracle Cloud Infrastructure Functions, based on the nuget package `OCI.DotNetSDK.Functions`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.Functions/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.OCI.Functions?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.OCI.Functions Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.KeyManagement/"><b>NetEvolve.HealthChecks.OCI.KeyManagement</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Oracle Cloud Infrastructure Key Management, based on the nuget package `OCI.DotNetSDK.Keymanagement`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.KeyManagement/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.OCI.KeyManagement?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.OCI.KeyManagement Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.NoSQL/"><b>NetEvolve.HealthChecks.OCI.NoSQL</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Oracle Cloud Infrastructure NoSQL Database, based on the nuget package `OCI.DotNetSDK.Nosql`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.NoSQL/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.OCI.NoSQL?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.OCI.NoSQL Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.Notifications/"><b>NetEvolve.HealthChecks.OCI.Notifications</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Oracle Cloud Infrastructure Notifications, based on the nuget package `OCI.DotNetSDK.Ons`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.Notifications/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.OCI.Notifications?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.OCI.Notifications Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.ObjectStorage/"><b>NetEvolve.HealthChecks.OCI.ObjectStorage</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Oracle Cloud Infrastructure Object Storage, based on the nuget package `OCI.DotNetSDK.Objectstorage`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.ObjectStorage/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.OCI.ObjectStorage?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.OCI.ObjectStorage Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.Queue/"><b>NetEvolve.HealthChecks.OCI.Queue</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Oracle Cloud Infrastructure Queue, based on the nuget package `OCI.DotNetSDK.Queue`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.Queue/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.OCI.Queue?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.OCI.Queue Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.Secrets/"><b>NetEvolve.HealthChecks.OCI.Secrets</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Oracle Cloud Infrastructure Vault Secrets, based on the nuget package `OCI.DotNetSDK.Vault`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.Secrets/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.OCI.Secrets?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.OCI.Secrets Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.Streaming/"><b>NetEvolve.HealthChecks.OCI.Streaming</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Oracle Cloud Infrastructure Streaming, based on the nuget package `OCI.DotNetSDK.Streaming`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.OCI.Streaming/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.OCI.Streaming?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.OCI.Streaming Version" />
         </a>
       </td>
     </tr>
@@ -1148,7 +1388,7 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.QuestDB/"><b>NetEvolve.HealthChecks.QuestDB</b></a><br/>
         <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
-        <p>Contains HealthChecks for QuestDB, based on the nuget package `net-questdb-client`.</p>
+        <p>Contains HealthChecks for QuestDB, based on `HttpClient`.</p>
       </td>
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.QuestDB/">
@@ -1206,6 +1446,18 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
     </tr>
     <tr>
       <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.SendGrid/"><b>NetEvolve.HealthChecks.SendGrid</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for SendGrid, based on the nuget package `SendGrid`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.SendGrid/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.SendGrid?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.SendGrid Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Seq/"><b>NetEvolve.HealthChecks.Seq</b></a><br/>
         <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
         <p>Contains HealthChecks for the Seq service, based on the nuget package `Seq.Api`.</p>
@@ -1213,6 +1465,30 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Seq/">
           <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Seq?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Seq Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Sftp/"><b>NetEvolve.HealthChecks.Sftp</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for SFTP, based on the nuget package `SSH.NET`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Sftp/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Sftp?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Sftp Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Smtp/"><b>NetEvolve.HealthChecks.Smtp</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for SMTP, based on the nuget package `MailKit`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Smtp/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Smtp?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Smtp Version" />
         </a>
       </td>
     </tr>
@@ -1297,6 +1573,54 @@ This is the special [`.github`](https://docs.github.com/en/organizations/collabo
       <td>
         <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.SqlServer.Legacy/">
           <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.SqlServer.Legacy?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.SqlServer.Legacy Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Temporal/"><b>NetEvolve.HealthChecks.Temporal</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Temporal, based on the nuget package `Temporalio`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Temporal/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Temporal?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Temporal Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Typesense/"><b>NetEvolve.HealthChecks.Typesense</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Typesense, based on the nuget package `Typesense`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Typesense/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Typesense?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Typesense Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Vault/"><b>NetEvolve.HealthChecks.Vault</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for HashiCorp Vault, based on the nuget package `VaultSharp`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Vault/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Vault?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Vault Version" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Weaviate/"><b>NetEvolve.HealthChecks.Weaviate</b></a><br/>
+        <sup><a href="https://github.com/dailydevops/healthchecks">https://github.com/dailydevops/healthchecks</a></sup><br/>
+        <p>Contains HealthChecks for Weaviate, based on the nuget package `Weaviate.Client`.</p>
+      </td>
+      <td>
+        <a href="https://www.nuget.org/packages/NetEvolve.HealthChecks.Weaviate/">
+          <img src="https://img.shields.io/nuget/v/NetEvolve.HealthChecks.Weaviate?logo=nuget&style=for-the-badge" alt="NetEvolve.HealthChecks.Weaviate Version" />
         </a>
       </td>
     </tr>
