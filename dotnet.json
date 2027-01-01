@@ -72,7 +72,8 @@
         "NetEvolve",
         "NetEvolve.*"
       ],
-      "minimumReleaseAge": null
+      "minimumReleaseAge": null,
+      "automerge": true
     },
     {
       "matchManagers": [
